@@ -56,6 +56,7 @@ o	Set up the SoftEther VPN server on a connection provided by an ISP that does n
 o	Clients can use a different ISP to connect to the SoftEther VPN server. This approach bypasses restrictions from their primary ISP.
 3.	Enabling SSL-VPN Mode
 o	SoftEther VPN’s SSL-VPN mode encapsulates VPN traffic in HTTPS, making it harder for ISPs to detect and block.
+
 **________________________________________**
 
 
